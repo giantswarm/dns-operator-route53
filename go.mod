@@ -13,7 +13,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus/client_golang v1.25.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	k8s.io/api v0.38.0
 	k8s.io/apiextensions-apiserver v0.38.0
 	k8s.io/apimachinery v0.38.0
